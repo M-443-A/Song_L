@@ -2,564 +2,77 @@
 <html lang="fa" dir="rtl">
 
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width,
-                   initial-scale=1.0,
-                   maximum-scale=1.0,
-                   user-scalable=no">
-
-    <meta name="theme-color" content="#080607">
-
-    <title>یادگار</title>
-
-    <link rel="stylesheet" href="style.css">
-
-    <link rel="preconnect"
-          href="https://fonts.googleapis.com">
-
-    <link rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap"
-          rel="stylesheet">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#26070d">
+  <meta name="description" content="یک یادگار کوچک;">
+  <title>یادگار</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 
-
 <body>
-
-
-    <!-- نورهای پس زمینه -->
-
-    <div class="ambient ambient-one"></div>
-    <div class="ambient ambient-two"></div>
-
-
-    <!-- ستاره ها -->
-
-    <div class="stars"></div>
-    <div class="stars stars-two"></div>
-
-
-    <main class="page">
-
-
-        <!-- قاب اصلی -->
-
-        <section class="frame">
-
-
-            <div class="frame-inner">
-
-
-                <!-- گوشه های تزئینی -->
-
-                <span class="corner top-right"></span>
-                <span class="corner top-left"></span>
-
-                <span class="corner bottom-right"></span>
-                <span class="corner bottom-left"></span>
-
-
-                <!-- محتوای اصلی -->
-
-                <div class="content">
-
-
-                    <!-- قلب -->
-
-                    <div class="heart-area">
-
-                        <div class="heart-glow"></div>
-
-                        <div class="heart">
-                            ♥
-                        </div>
-
-                    </div>
-
-
-                    <!-- عنوان -->
-
-                    <div class="title-area">
-
-
-                        <div class="small-line">
-                            یک خاطره
-                        </div>
-
-
-                        <h1>
-                            یـادگــــــــــار
-                        </h1>
-
-
-                        <div class="gold-line">
-
-                            <span></span>
-
-                            <i>♥</i>
-
-                            <span></span>
-
-                        </div>
-
-
-                        <p>
-                            این آهنـــــــگ...
-                        </p>
-
-
-                    </div>
-
-
-                    <!-- پلیر -->
-
-                    <div class="player">
-
-
-                        <!-- زمان -->
-
-                        <div class="time-row">
-
-                            <span id="currentTime">
-                                00:00
-                            </span>
-
-                            <span id="duration">
-                                00:00
-                            </span>
-
-                        </div>
-
-
-                        <!-- نوار پیشرفت -->
-
-                        <div
-                            class="progress-container"
-                            id="progressContainer">
-
-                            <div
-                                class="progress"
-                                id="progress">
-                            </div>
-
-                        </div>
-
-
-                        <!-- دکمه -->
-
-                        <div class="controls">
-
-                            <button
-                                id="playBtn"
-                                class="play-btn"
-                                aria-label="پخش آهنگ">
-
-                                <span id="playIcon">
-                                    ▶
-                                </span>
-
-                            </button>
-
-                        </div>
-
-
-                        <!-- وضعیت -->
-
-                        <div
-                            class="playing-text"
-                            id="playingText">
-
-                        دکمه پخش👆
-
-                        </div>
-
-
-                    </div>
-
-
-                    <!-- نوشته پایین داخل قاب -->
-
-                    <div class="bottom-text">
-
-                        <span></span>
-
-                        <p>
-                            بعضی خاطره‌ها
-                            برای همیشه می‌مانند
-                        </p>
-
-                        <span></span>
-
-                    </div>
-
-
-                </div>
-
-
-                <!-- فوتر داخل خود قاب -->
-
-                <div class="footer">
-
-                    <span>
-                        یک خاطره
-                    </span>
-
-                    <b>•</b>
-
-                    <span>
-                        یک صدا
-                    </span>
-
-                    <b>•</b>
-
-                    <span>
-                        برای همیشه
-                    </span>
-
-                </div>
-
-
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+
+  <main class="site-shell">
+    <header class="topline">
+    </header>
+
+    <section class="intro" aria-label="نامه عاشقانه">
+      <p class="eyebrow">A LITTLE LETTER, JUST FOR YOU</p>
+      <h1>برای تو، <em>برای همیشه</em></h1>
+      <p class="intro-copy">بعضی احساس‌ها را نمی‌شود در چند کلمه گفت…<br>یادگار😍</p>
+    </section>
+
+    <section class="letter-stage" id="letterStage">
+      <div class="envelope-wrap">
+        <button class="envelope" id="openLetter" type="button" aria-label="باز کردن نامه">
+          <span class="envelope-back"></span>
+          <span class="letter-peek"><span></span><b>♥️</b></span>
+          <span class="envelope-front"></span>
+          <span class="envelope-flap"></span>
+          <span class="wax-seal">♥</span>
+        </button>
+        <p class="open-hint" id="openHint">برای بازکردن نامه لمس کن <span>⬆</span></p>
+      </div>
+
+      <article class="letter-content" id="letterContent" aria-hidden="true">
+        <div class="letter-heading">
+          <h2>یک خاطره، یک صدا…</h2>
+          <p>بدورت بگردم🚶 <span></span></p>
+        </div>
+
+
+        <section class="music-card" aria-label="پخش آهنگ">
+          <div class="record-wrap">
+            <div class="record"><span class="record-label">♥</span></div>
+          </div>
+          <div class="music-info">
+            <h3>آهنگ موردعلاقه ما</h3>
+            <p>هر بار که شنیده شود، خاطره‌ای زنده می‌شود.</p>
+            <div class="wave" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
             </div>
-
-
-        </section>
-
-
-    </main>
-
-
-    <!-- آهنگ -->
-
-    <audio
-        id="audioPlayer"
-        preload="metadata"
-        src="adio/song.mp3">
-    </audio>
-
-
-    <script>
-
-
-        const audio =
-            document.getElementById(
-                "audioPlayer"
-            );
-
-
-        const playBtn =
-            document.getElementById(
-                "playBtn"
-            );
-
-
-        const playIcon =
-            document.getElementById(
-                "playIcon"
-            );
-
-
-        const progress =
-            document.getElementById(
-                "progress"
-            );
-
-
-        const progressContainer =
-            document.getElementById(
-                "progressContainer"
-            );
-
-
-        const currentTime =
-            document.getElementById(
-                "currentTime"
-            );
-
-
-        const duration =
-            document.getElementById(
-                "duration"
-            );
-
-
-        const playingText =
-            document.getElementById(
-                "playingText"
-            );
-
-
-        let isPlaying = false;
-
-
-        /* =========================
-           زمان
-        ========================= */
-
-        function formatTime(seconds) {
-
-            if (!isFinite(seconds)) {
-
-                return "00:00";
-
-            }
-
-
-            const minutes =
-                Math.floor(
-                    seconds / 60
-                );
-
-
-            const secs =
-                Math.floor(
-                    seconds % 60
-                );
-
-
-            return (
-
-                String(minutes)
-                    .padStart(2, "0")
-
-                +
-
-                ":"
-
-                +
-
-                String(secs)
-                    .padStart(2, "0")
-
-            );
-
-        }
-
-
-        /* =========================
-           اطلاعات آهنگ
-        ========================= */
-
-        audio.addEventListener(
-            "loadedmetadata",
-            () => {
-
-                duration.textContent =
-                    formatTime(
-                        audio.duration
-                    );
-
-            }
-        );
-
-
-        /* =========================
-           پخش / توقف
-        ========================= */
-
-        playBtn.addEventListener(
-            "click",
-            async () => {
-
-
-                if (!isPlaying) {
-
-
-                    try {
-
-                        await audio.play();
-
-
-                        isPlaying = true;
-
-
-                        playIcon.textContent =
-                            "Ⅱ";
-
-
-                        playBtn.classList.add(
-                            "playing"
-                        );
-
-
-                        document.body.classList.add(
-                            "music-playing"
-                        );
-
-
-                        playingText.textContent =
-                            "در حال پخش آهنگ...";
-
-
-                    }
-
-                    catch (error) {
-
-                        playingText.textContent =
-                            "برای پخش دوباره لمس کنید";
-
-                    }
-
-
-                }
-
-                else {
-
-
-                    audio.pause();
-
-
-                    isPlaying = false;
-
-
-                    playIcon.textContent =
-                        "▶";
-
-
-                    playBtn.classList.remove(
-                        "playing"
-                    );
-
-
-                    document.body.classList.remove(
-                        "music-playing"
-                    );
-
-
-                    playingText.textContent =
-                        "آهنگ متوقف شد";
-
-
-                }
-
-            }
-        );
-
-
-        /* =========================
-           نوار پیشرفت
-        ========================= */
-
-        audio.addEventListener(
-            "timeupdate",
-            () => {
-
-
-                if (!audio.duration) {
-
-                    return;
-
-                }
-
-
-                const percentage =
-                    (
-                        audio.currentTime /
-                        audio.duration
-                    ) * 100;
-
-
-                progress.style.width =
-                    percentage + "%";
-
-
-                currentTime.textContent =
-                    formatTime(
-                        audio.currentTime
-                    );
-
-            }
-        );
-
-
-        /* =========================
-           کلیک روی نوار
-        ========================= */
-
-        progressContainer.addEventListener(
-            "click",
-            (event) => {
-
-
-                if (!audio.duration) {
-
-                    return;
-
-                }
-
-
-                const rect =
-                    progressContainer
-                        .getBoundingClientRect();
-
-
-                const position =
-                    event.clientX -
-                    rect.left;
-
-
-                const percentage =
-                    position /
-                    rect.width;
-
-
-                audio.currentTime =
-                    percentage *
-                    audio.duration;
-
-            }
-        );
-
-
-        /* =========================
-           پایان آهنگ
-        ========================= */
-
-        audio.addEventListener(
-            "ended",
-            () => {
-
-
-                isPlaying = false;
-
-
-                playIcon.textContent =
-                    "▶";
-
-
-                playBtn.classList.remove(
-                    "playing"
-                );
-
-
-                document.body.classList.remove(
-                    "music-playing"
-                );
-
-
-                progress.style.width =
-                    "0%";
-
-
-                currentTime.textContent =
-                    "00:00";
-
-
-                playingText.textContent =
-                    "برای شنیدن دوباره، لمس کنید";
-
-            }
-        );
-
-
-    </script>
-
-
+            <div class="time-row"><span id="currentTime">00:00</span><span id="duration">00:00</span></div>
+            <div class="progress-track" id="progressTrack" role="slider" aria-label="موقعیت آهنگ" aria-valuemin="0"
+              aria-valuemax="100" aria-valuenow="0" tabindex="0"><span id="progress"></span></div>
+            <div class="player-controls">
+              <button id="playBtn" class="play-btn" type="button" aria-label="پخش آهنگ"><span
+                  id="playIcon">▶</span></button>
+              <span id="playingText">برای شنیدن آهنگ، پخش را بزن</span>
+            </div>
+          </div>
+      </article>
+    </section>
+  </main>
+
+  <audio id="audioPlayer" preload="metadata" src="adio/song.mp3"></audio>
 </body>
 
 </html>
